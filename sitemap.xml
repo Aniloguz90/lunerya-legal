@@ -66,4 +66,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/"/>
   </url>
+  <url>
+    <loc>https://lunerya.lingoshop.app/tr/ruyalar/kitap/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/kitap/"/>
+  </url>
 </urlset>
