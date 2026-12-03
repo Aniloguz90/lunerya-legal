@@ -106,3 +106,16 @@ footer a{color:var(--muted)}
 .legal .tabs a{font-size:.85rem;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);text-decoration:none}
 .legal .tabs a[aria-current]{color:var(--midnight);background:var(--gold);border-color:var(--gold)}
 footer .attr{flex-basis:100%;font-size:.8rem}
+
+/* release 2 (2026-12-03): Cosmic Cards page grid, hub/cards CTA, wide article */
+.article.wide{max-width:980px}
+.article .lead{font-size:1.08rem;color:var(--ivory)}
+.cc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;margin:1.4rem 0 2rem}
+@media (min-width:760px){.cc-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px}}
+.cc-grid figure{margin:0}
+.cc-grid img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 40px -18px rgba(0,0,0,.8),0 0 0 1px var(--line)}
+.cc-grid figcaption{margin-top:10px;font-size:.84rem;line-height:1.45;color:var(--muted)}
+.cc-grid figcaption span{display:block;color:var(--gold);font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;margin-bottom:2px}
+.cc-grid figcaption b{display:block;color:var(--ivory);font-weight:600;font-size:.95rem;margin-bottom:4px}
+.center-cta{text-align:center;margin:2.4rem 0}
+.center-cta .badge{display:inline-block;margin:.6rem 0 .2rem}

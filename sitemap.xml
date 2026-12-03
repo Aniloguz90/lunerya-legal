@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://lunerya.lingoshop.app/about/how-we-write/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/about/how-we-write/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/hakkinda/nasil-yaziyoruz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/about/how-we-write/"/>
+  </url>
+  <url>
+    <loc>https://lunerya.lingoshop.app/cosmic-cards/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/cosmic-cards/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/kozmik-kartlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/cosmic-cards/"/>
+  </url>
+  <url>
     <loc>https://lunerya.lingoshop.app/dreams/books/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/books/"/>
@@ -9,21 +23,21 @@
   </url>
   <url>
     <loc>https://lunerya.lingoshop.app/dreams/falling/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/falling/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/dusmek/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/falling/"/>
   </url>
   <url>
     <loc>https://lunerya.lingoshop.app/dreams/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/"/>
   </url>
   <url>
     <loc>https://lunerya.lingoshop.app/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/"/>
@@ -53,22 +67,36 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/gizlilik/"/>
   </url>
   <url>
+    <loc>https://lunerya.lingoshop.app/tr/hakkinda/nasil-yaziyoruz/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/about/how-we-write/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/hakkinda/nasil-yaziyoruz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/about/how-we-write/"/>
+  </url>
+  <url>
     <loc>https://lunerya.lingoshop.app/tr/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/"/>
   </url>
   <url>
+    <loc>https://lunerya.lingoshop.app/tr/kozmik-kartlar/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/cosmic-cards/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/kozmik-kartlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/cosmic-cards/"/>
+  </url>
+  <url>
     <loc>https://lunerya.lingoshop.app/tr/ruyalar/dusmek/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/dusmek/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/falling/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/falling/"/>
   </url>
   <url>
     <loc>https://lunerya.lingoshop.app/tr/ruyalar/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/"/>
