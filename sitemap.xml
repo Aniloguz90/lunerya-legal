@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://lunerya.lingoshop.app/dreams/books/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/books/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/kitap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/books/"/>
+  </url>
+  <url>
     <loc>https://lunerya.lingoshop.app/dreams/falling/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/falling/"/>
@@ -70,5 +77,7 @@
     <loc>https://lunerya.lingoshop.app/tr/ruyalar/kitap/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://lunerya.lingoshop.app/tr/ruyalar/kitap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lunerya.lingoshop.app/dreams/books/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lunerya.lingoshop.app/dreams/books/"/>
   </url>
 </urlset>
