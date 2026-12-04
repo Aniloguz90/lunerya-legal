@@ -21,9 +21,9 @@
 </div></header>
 <main class="legal">
 <p class="tabs"><a href="../privacy/" aria-current=page>Privacy Policy</a><a href="../support/">Support</a></p>
-<!-- Content below is copied verbatim from the official page https://lunerya.lingoshop.app/privacy/ (2026-12-01); only links were made relative and two stray Markdown ** were rendered as bold. -->
+<!-- Content below is the policy body rendered from Docs/release/privacy-policy.en.md (effective 4 December 2026) with scripts/build-legal-pages.py render(), 2026-12-04, as for the 2026-12-01 copy of the official page; only the page chrome around it is the site's. -->
 <h1>Lunerya Privacy Policy</h1>
-<p><strong>Effective date:</strong> 30 November 2026 <strong>Data controller:</strong> see §10. "Lunerya", "we" and "us" refer to the developer and operator of Lunerya. <strong>Contact:</strong> <a href="mailto:support@lingoshop.app">support@lingoshop.app</a></p>
+<p><strong>Effective date:</strong> 4 December 2026 <strong>Data controller:</strong> see §10. "Lunerya", "we" and "us" refer to the developer and operator of Lunerya. <strong>Contact:</strong> <a href="mailto:support@lingoshop.app">support@lingoshop.app</a></p>
 <p>Lunerya is a dream journal with optional AI dream readings. This policy explains what data the app and our server process, why, for how long, and your rights.</p>
 <h2>1. Summary</h2>
 <ul><li><strong>Lunerya keeps your dream journal on your device.</strong> Lunerya doesn't upload, sync or back up your journal to its server or to any cloud storage of its own. Only what you send for a reading reaches our server (§2.1), and our server doesn't store your dream text.
@@ -90,6 +90,12 @@
 <ul><li><strong>What:</strong> which Cosmic Cards you have revealed and when (card number, time, and whether it was one of your 5 free cards). We store this under a <strong>pseudonym</strong> (a one-way keyed hash of Apple's identifier of your App Store account's download of the app), never with your name, Apple ID or email.
 </li><li><strong>Why:</strong> to keep your collection when you reinstall the app or use another device, and to apply the 5 free cards and the 24 hours between cards.
 </li><li><strong>How:</strong> revealing a card involves no AI, and nothing is sent to OpenAI. Your dream journal is never linked to your collection.
+</li><li><strong>Copy on your device (app version 1.0.4 and later):</strong> so the Cards tab can show your collection straight away, the app keeps a copy of it on your iPhone. The copy contains the numbers of the cards you have revealed and when you revealed them, how many cards you have, your title, the last card status our server reported (available, waiting 24 hours, subscription needed, or season complete), the time our server said your next card becomes available, when you last opened the Cards tab, and when the copy was last saved. It is labelled with a one-way hash of your App Store account's identifier for this app, never the identifier itself. It doesn't contain your Apple ID, your purchase records, your journal or how many free cards you have left.
+<ul><li><strong>When it is shown:</strong> only after your iPhone has verified, through the App Store, that the app belongs to the same App Store account. It is never shown to a different App Store account: the app deletes it the next time it looks up the collection for that other account. If no account can be verified, the copy isn't shown; if our server doesn't accept the account, the copy is taken off the screen.
+</li><li><strong>When it is replaced:</strong> only when our server confirms your collection. The copy never decides whether you can reveal a card; our server always does.
+</li><li><strong>Not sent to us:</strong> the app never sends this copy to our server or to anyone else.
+</li><li><strong>Deleting it:</strong> deleting the app deletes the copy from your iPhone. "Delete All My Dreams" doesn't delete it, because it isn't part of your journal. A copy may remain in iCloud or computer backups of your iPhone made before you deleted the app; those backups are kept and deleted according to your backup settings and Apple's services, and Lunerya can't access or delete them (see §1).
+</li></ul>
 </li><li><strong>Legal basis:</strong> performance of the contract with you (providing the feature you use).
 </li></ul>
 <h2>3. Who receives data</h2>
@@ -116,6 +122,7 @@
 <tr><td>Installation key and the lifetime free-reading counter</td><td>No automatic expiry: needed so the 5 free readings stay limited per installation</td></tr>
 <tr><td>Purchased-credit and purchase records</td><td>No automatic expiry: purchased readings never expire, and records are needed for restores and refunds</td></tr>
 <tr><td>Cosmic Cards collection</td><td>No automatic expiry: kept so your collection is never lost, also after a subscription ends</td></tr>
+<tr><td>Cosmic Cards copy on your device (app version 1.0.4 and later)</td><td>On your iPhone until our server next confirms your collection (the copy is then replaced), the app looks up the collection for a different App Store account (the copy is then deleted), or you delete the app. Copies in your own iCloud or computer backups are kept and deleted according to your backup settings and Apple's services; Lunerya can't access or delete them</td></tr>
 <tr><td>IP address used for the country lookup</td><td>Not stored (in memory during the request only)</td></tr>
 <tr><td>Server logs</td><td>14 days</td></tr>
 <tr><td>Database backups</td><td>Up to 35 days (point-in-time recovery)</td></tr>
